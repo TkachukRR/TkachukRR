@@ -1,41 +1,44 @@
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=24&duration=3000&pause=1000&color=D97706&width=520&lines=Hi%2C+I'm+Roman+%F0%9F%91%8B;Software+Engineer;Angular+%C2%B7+Ionic+%C2%B7+TypeScript;Building+web+%26+mobile+apps)](https://git.io/typing-svg)
+<div align="center">
 
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=24&duration=3000&pause=1000&color=D97706&center=true&vCenter=true&width=560&lines=Hi%2C+I'm+Roman+%F0%9F%91%8B;Software+Engineer+(Angular);Angular+%C2%B7+TypeScript+%C2%B7+RxJS+%C2%B7+Ionic;Web+%26+mobile+apps)](https://git.io/typing-svg)
 
-![Profile Views](https://komarev.com/ghpvc/?username=TkachukRR&color=d97706&style=flat-square)
+**Software Engineer (Angular)** · 4+ years of commercial experience · Warsaw, remote / hybrid
 
-### Contacts
+[![CV](https://img.shields.io/badge/CV-Online-d97706?style=flat-square&logo=googlechrome&logoColor=white)](https://cv-software-engineer-roman-tkachuk.netlify.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-TkachukRR-d97706?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/TkachukRR)
+[![Telegram](https://img.shields.io/badge/Telegram-Chat-d97706?style=flat-square&logo=telegram&logoColor=white)](https://t.me/TkachukRR)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-TkachukRR-d97706?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/TkachukRR)
-[![Telegram](https://img.shields.io/badge/Telegram-Chat-d97706?style=flat-square&logo=telegram)](https://t.me/TkachukRR)
-[![CV](https://img.shields.io/badge/CV-Online-d97706?style=flat-square&logo=googlechrome)](https://cv-software-engineer-roman-tkachuk.netlify.app/)
+</div>
 
-### Stack
+### 🧭 About me
+
+- 🔧 **PX** (lead generation, since 2025): shared core logic in an Angular monorepo of 20+ apps on internal libraries; lead forms and landing pages; unit tests for all lead forms, SonarCloud and ESLint; code review.
+- 📱 **XTrades**: cross-platform trading app (Web, iOS, Android) with Angular 18 and Ionic/Capacitor, real-time data via SignalR, NgRx. Speed Index 5.3s → 1.9s. App Store and Google Play releases.
+- 🗺️ **Andersen**: Leaflet map components for financial data, accessibility to WCAG 2.1 AA.
+- 🤖 Claude Code and Copilot for coding and code review.
+- 🌱 Before IT: 13 years in engineering, from engineer to director, leading a team of up to 10.
+
+### 🛠️ Stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=angular,ts,js,html,css,sass,dotnet&perline=7" />
+  <img src="https://skillicons.dev/icons?i=angular,ts,js,html,css,sass,tailwind&perline=7" />
 </p>
 <p>
-  <img src="https://skillicons.dev/icons?i=tailwind,bootstrap,astro,git,bitbucket,jenkins,github&perline=7" />
+  <img src="https://skillicons.dev/icons?i=git,github,jenkins,astro,dotnet&perline=7" />
 </p>
-
 <p>
   <img src="https://img.shields.io/badge/RxJS-B7178C?style=flat-square&logo=reactivex&logoColor=white" />
-  <img src="https://img.shields.io/badge/Leaflet-199900?style=flat-square&logo=leaflet&logoColor=white" />
+  <img src="https://img.shields.io/badge/NgRx-BA2BD2?style=flat-square&logo=ngrx&logoColor=white" />
+  <img src="https://img.shields.io/badge/Ionic-3880FF?style=flat-square&logo=ionic&logoColor=white" />
   <img src="https://img.shields.io/badge/Capacitor-119EFF?style=flat-square&logo=capacitor&logoColor=white" />
-  <img src="https://img.shields.io/badge/Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=black" />
-  <img src="https://img.shields.io/badge/Gulp-CF4647?style=flat-square&logo=gulp&logoColor=white" />
-  <img src="https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white" />
+  <img src="https://img.shields.io/badge/SignalR-512BD4?style=flat-square&logo=dotnet&logoColor=white" />
   <img src="https://img.shields.io/badge/PrimeNG-DD0031?style=flat-square&logo=primeng&logoColor=white" />
-  <img src="https://img.shields.io/badge/SignalR-000000?style=flat-square&logo=signalr&logoColor=white" />
+  <img src="https://img.shields.io/badge/Leaflet-199900?style=flat-square&logo=leaflet&logoColor=white" />
+  <img src="https://img.shields.io/badge/Jasmine%20%2F%20Karma-8A4182?style=flat-square&logo=jasmine&logoColor=white" />
+  <img src="https://img.shields.io/badge/SonarCloud-F3702A?style=flat-square&logo=sonarcloud&logoColor=white" />
+  <img src="https://img.shields.io/badge/Gulp-CF4647?style=flat-square&logo=gulp&logoColor=white" />
 </p>
 
-<br/>
+### 🌍 Languages
 
-`Angular v14–18` &nbsp; `Ionic / Capacitor` &nbsp; `NgRx` &nbsp; `RxJS` &nbsp; `Astro`  
-`TypeScript` &nbsp; `SASS` &nbsp; `Tailwind CSS` &nbsp; `CI/CD` &nbsp; `SonarCloud`
-
-### Statistics
-
-<p>
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=TkachukRR&theme=transparent&hide_border=true&ring=D97706&fire=D97706&currStreakLabel=D97706" alt="GitHub Streak" />
-</p>
+English B2 · Polish C1 · Ukrainian native

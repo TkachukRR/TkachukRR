@@ -8,6 +8,13 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-TkachukRR-d97706?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/TkachukRR)
 [![Telegram](https://img.shields.io/badge/Telegram-Chat-d97706?style=flat-square&logo=telegram&logoColor=white)](https://t.me/TkachukRR)
 
+<p>
+  <img src="https://img.shields.io/badge/Angular-14–18-d97706?style=flat-square&logo=angular&logoColor=white" />
+  <img src="https://img.shields.io/badge/Experience-4%2B_years_commercial-d97706?style=flat-square" />
+  <img src="https://img.shields.io/badge/Location-Warsaw_·_remote%2Fhybrid-d97706?style=flat-square" />
+  <img src="https://img.shields.io/badge/Languages-EN_B2_·_PL_C1_·_UA_native-d97706?style=flat-square" />
+</p>
+
 </div>
 
 ### 🧭 About me
@@ -17,6 +24,14 @@
 - 🗺️ **Andersen**: Leaflet map components for financial data, accessibility to WCAG 2.1 AA.
 - 🤖 Claude Code and Copilot for coding and code review.
 - 🌱 Before IT: 13 years in engineering, from engineer to director, leading a team of up to 10.
+
+### 📌 Featured projects
+
+- [**geo-hexagon-map**](https://github.com/TkachukRR/geo-hexagon-map): Angular 18 + Leaflet + H3. GeoJSON regions rendered as a hexagon grid that adapts to the zoom level. [Live demo](https://geo-hexagon-map.netlify.app/)
+- [**36-input-password-directive**](https://github.com/TkachukRR/36-input-password-directive): Angular 17 structural directive that adds a live password-strength bar to any password input.
+- [**28-angular-superheroes**](https://github.com/TkachukRR/28-angular-superheroes): Angular 15 superhero battle game on the SuperHero API, with search, battles, power-ups and battle history. [Live demo](https://tkachukrr.github.io/28-angular-superheroes/)
+- [**42-EasyRent**](https://github.com/TkachukRR/42-EasyRent): Responsive HTML/SCSS markup for a sports-equipment rental service, built for Blazor. [Live demo](https://easyrent-service.netlify.app)
+- [**40-AcademyIT**](https://github.com/TkachukRR/40-AcademyIT): Responsive HTML/SCSS markup for an online UX/UI learning platform, built for Blazor. [Live demo](https://academyuxui.netlify.app)
 
 ### 🛠️ Stack
 

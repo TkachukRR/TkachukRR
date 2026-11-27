@@ -9,7 +9,7 @@
 [![Telegram](https://img.shields.io/badge/Telegram-Chat-d97706?style=flat-square&logo=telegram&logoColor=white)](https://t.me/TkachukRR)
 
 <p>
-  <img src="https://img.shields.io/badge/Angular-14–18-d97706?style=flat-square&logo=angular&logoColor=white" />
+  <img src="https://img.shields.io/badge/Angular-14–20-d97706?style=flat-square&logo=angular&logoColor=white" />
   <img src="https://img.shields.io/badge/Experience-4%2B_years_commercial-d97706?style=flat-square" />
   <img src="https://img.shields.io/badge/Location-Warsaw_·_remote%2Fhybrid-d97706?style=flat-square" />
   <img src="https://img.shields.io/badge/Languages-EN_B2_·_PL_C1_·_UA_native-d97706?style=flat-square" />

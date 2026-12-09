@@ -31,7 +31,8 @@
 - [**password-strength-directive**](https://github.com/TkachukRR/password-strength-directive): Angular 17 structural directive that adds a live password-strength bar to any password input. [Live demo](https://tkachukrr.github.io/password-strength-directive/)
 - [**superheroes**](https://github.com/TkachukRR/superheroes): Angular 15 superhero battle game on the SuperHero API, with search, battles, power-ups and battle history. [Live demo](https://tkachukrr.github.io/superheroes/)
 - [**easyrent**](https://github.com/TkachukRR/easyrent): Responsive HTML/SCSS markup for a sports-equipment rental service, built for Blazor. [Live demo](https://easyrent-service.netlify.app)
-- [**40-AcademyIT**](https://github.com/TkachukRR/40-AcademyIT): Responsive HTML/SCSS markup for an online UX/UI learning platform, built for Blazor. [Live demo](https://academyuxui.netlify.app)
+- [**admin-panel**](https://github.com/TkachukRR/admin-panel): Angular 16 admin panel with signals: users table, create/edit/delete form with validation, mocked API. [Live demo](https://tkachukrr.github.io/admin-panel/)
+- [**emotion-analysis-console**](https://github.com/TkachukRR/emotion-analysis-console): UI of a real-time emotion analysis console with live camera and microphone and emotion panels (HTML, CSS, vanilla JS). [Live demo](https://tkachukrr.github.io/emotion-analysis-console/)
 
 ### 🛠️ Stack
 

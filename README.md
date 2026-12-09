@@ -28,9 +28,9 @@
 ### 📌 Featured projects
 
 - [**geo-hexagon-map**](https://github.com/TkachukRR/geo-hexagon-map): Angular 18 + Leaflet + H3. GeoJSON regions rendered as a hexagon grid that adapts to the zoom level. [Live demo](https://geo-hexagon-map.netlify.app/)
-- [**36-input-password-directive**](https://github.com/TkachukRR/36-input-password-directive): Angular 17 structural directive that adds a live password-strength bar to any password input.
-- [**28-angular-superheroes**](https://github.com/TkachukRR/28-angular-superheroes): Angular 15 superhero battle game on the SuperHero API, with search, battles, power-ups and battle history. [Live demo](https://tkachukrr.github.io/28-angular-superheroes/)
-- [**42-EasyRent**](https://github.com/TkachukRR/42-EasyRent): Responsive HTML/SCSS markup for a sports-equipment rental service, built for Blazor. [Live demo](https://easyrent-service.netlify.app)
+- [**password-strength-directive**](https://github.com/TkachukRR/password-strength-directive): Angular 17 structural directive that adds a live password-strength bar to any password input. [Live demo](https://tkachukrr.github.io/password-strength-directive/)
+- [**superheroes**](https://github.com/TkachukRR/superheroes): Angular 15 superhero battle game on the SuperHero API, with search, battles, power-ups and battle history. [Live demo](https://tkachukrr.github.io/superheroes/)
+- [**easyrent**](https://github.com/TkachukRR/easyrent): Responsive HTML/SCSS markup for a sports-equipment rental service, built for Blazor. [Live demo](https://easyrent-service.netlify.app)
 - [**40-AcademyIT**](https://github.com/TkachukRR/40-AcademyIT): Responsive HTML/SCSS markup for an online UX/UI learning platform, built for Blazor. [Live demo](https://academyuxui.netlify.app)
 
 ### 🛠️ Stack

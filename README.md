@@ -9,7 +9,7 @@
 [![Telegram](https://img.shields.io/badge/Telegram-Chat-d97706?style=flat-square&logo=telegram&logoColor=white)](https://t.me/TkachukRR)
 
 <p>
-  <img src="https://img.shields.io/badge/Angular-14–20-d97706?style=flat-square&logo=angular&logoColor=white" />
+  <img src="https://img.shields.io/badge/Angular-14–22-d97706?style=flat-square&logo=angular&logoColor=white" />
   <img src="https://img.shields.io/badge/Experience-4%2B_years_commercial-d97706?style=flat-square" />
   <img src="https://img.shields.io/badge/Location-Warsaw_·_remote%2Fhybrid-d97706?style=flat-square" />
   <img src="https://img.shields.io/badge/Languages-EN_B2_·_PL_C1_·_UA_native-d97706?style=flat-square" />
@@ -27,8 +27,8 @@
 
 ### 📌 Featured projects
 
-- [**geo-hexagon-map**](https://github.com/TkachukRR/geo-hexagon-map): Angular 18 + Leaflet + H3. GeoJSON regions rendered as a hexagon grid that adapts to the zoom level. [Live demo](https://geo-hexagon-map.netlify.app/)
-- [**password-strength-directive**](https://github.com/TkachukRR/password-strength-directive): Angular 17 structural directive that adds a live password-strength bar to any password input. [Live demo](https://tkachukrr.github.io/password-strength-directive/)
+- [**geo-hexagon-map**](https://github.com/TkachukRR/geo-hexagon-map): Angular 22 + Leaflet + H3. GeoJSON regions rendered as a hexagon grid that adapts to the zoom level. [Live demo](https://geo-hexagon-map.netlify.app/)
+- [**password-strength-directive**](https://github.com/TkachukRR/password-strength-directive): Angular 22 structural directive that adds a live password-strength bar to any password input. [Live demo](https://tkachukrr.github.io/password-strength-directive/)
 - [**superheroes**](https://github.com/TkachukRR/superheroes): Angular 15 superhero battle game on the SuperHero API, with search, battles, power-ups and battle history. [Live demo](https://tkachukrr.github.io/superheroes/)
 - [**easyrent**](https://github.com/TkachukRR/easyrent): Responsive HTML/SCSS markup for a sports-equipment rental service, built for Blazor. [Live demo](https://easyrent-service.netlify.app)
 - [**admin-panel**](https://github.com/TkachukRR/admin-panel): Angular 16 admin panel with signals: users table, create/edit/delete form with validation, mocked API. [Live demo](https://tkachukrr.github.io/admin-panel/)
@@ -51,6 +51,7 @@
   <img src="https://img.shields.io/badge/PrimeNG-DD0031?style=flat-square&logo=primeng&logoColor=white" />
   <img src="https://img.shields.io/badge/Leaflet-199900?style=flat-square&logo=leaflet&logoColor=white" />
   <img src="https://img.shields.io/badge/Jasmine%20%2F%20Karma-8A4182?style=flat-square&logo=jasmine&logoColor=white" />
+  <img src="https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white" />
   <img src="https://img.shields.io/badge/SonarCloud-F3702A?style=flat-square&logo=sonarcloud&logoColor=white" />
   <img src="https://img.shields.io/badge/Gulp-CF4647?style=flat-square&logo=gulp&logoColor=white" />
 </p>

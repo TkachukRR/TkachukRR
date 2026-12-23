@@ -29,10 +29,11 @@
 
 - [**geo-hexagon-map**](https://github.com/TkachukRR/geo-hexagon-map): Angular 22 + Leaflet + H3. Live USGS earthquakes of the last 30 days on a hexagon grid that adapts to the zoom level. Data is streamed and processed in a Web Worker and cached in IndexedDB; Lighthouse performance 61 → 100. [Live demo](https://geo-hexagon-map.netlify.app/)
 - [**superheroes**](https://github.com/TkachukRR/superheroes): Full-stack superhero battle game. Angular 22 (zoneless, signals) with a .NET 10 API, PostgreSQL and JWT sign-in; the API runs in Docker on Render. Battles are resolved on the server, with XP, levels and a leaderboard. The free server sleeps when idle, so the first load can take up to 30 seconds. [Live demo](https://tkachukrr.github.io/superheroes/)
-- [**password-strength-directive**](https://github.com/TkachukRR/password-strength-directive): Angular 22 structural directive that adds a live password-strength bar to any password input. [Live demo](https://tkachukrr.github.io/password-strength-directive/)
-- [**easyrent**](https://github.com/TkachukRR/easyrent): Responsive HTML/SCSS markup for a sports-equipment rental service, built for Blazor. [Live demo](https://easyrent-service.netlify.app)
 - [**admin-panel**](https://github.com/TkachukRR/admin-panel): Angular 22 admin panel with signals: users table, create/edit/delete form with validation, mocked API. [Live demo](https://tkachukrr.github.io/admin-panel/)
 - [**emotion-analysis-console**](https://github.com/TkachukRR/emotion-analysis-console): UI of a real-time emotion analysis console with live camera and microphone and emotion panels (HTML, CSS, vanilla JS). [Live demo](https://tkachukrr.github.io/emotion-analysis-console/)
+- [**beer-finder**](https://github.com/TkachukRR/beer-finder): Beer search on Blazor WebAssembly (.NET 10), moved step by step from a 2023 vanilla JS project. Filters, similar beers, a comparison chart and a saved catalogue for when the API is down; xUnit and bUnit tests. [Live demo](https://tkachukrr.github.io/beer-finder/)
+- [**password-strength-directive**](https://github.com/TkachukRR/password-strength-directive): Angular 22 structural directive that adds a live password-strength bar to any password input. [Live demo](https://tkachukrr.github.io/password-strength-directive/)
+- [**easyrent**](https://github.com/TkachukRR/easyrent): Responsive HTML/SCSS markup for a sports-equipment rental service, built for Blazor. [Live demo](https://easyrent-service.netlify.app)
 
 ### 🛠️ Stack
 
